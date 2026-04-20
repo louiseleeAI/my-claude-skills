@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Magazine Page - [Page Theme]</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Source+Han+Sans+CN:wght@300;400;700&display=swap" rel="stylesheet">
+<script>
+tailwind.config = { darkMode: 'class' }
+</script>
+<style>
+body {
+font-family: 'Source Han Sans CN', sans-serif;
+font-weight: 300;
+}
+h1, h2, h3, blockquote {
+font-family: 'Noto Serif SC', serif;
+}
+.magazine-page {
+width: 700px;
+height: 1160px;
+background: #fefefe;
+display: flex;
+flex-direction: column;
+overflow: hidden;
+transition: background-color 0.3s, color 0.3s;
+}
+.dark .magazine-page { background: #1f2937; }
+.dark p { color: #d1d5db; }
+.dark h1, .dark h2, .dark h3 { color: #f9fafb; }
+.dark blockquote { border-color: #4b5563; color: #d1d5db; }
+.drop-cap::first-letter {
+float: left; font-size: 4em; line-height: 0.8;
+margin: 0.1em 0.1em 0 0; font-weight: 700;
+font-family: 'Noto Serif SC', serif;
+}
+.breathing-space {
+letter-spacing: 0.05em; line-height: 1.8;
+}
+</style>
+</head>
+<body class="bg-gray-200 dark:bg-gray-800 flex items-center justify-center min-h-screen p-4 md:p-8">
+<article class="magazine-page shadow-2xl p-16">
+<!-- Content will be inserted here -->
+</article>
+</body>
+</html>
